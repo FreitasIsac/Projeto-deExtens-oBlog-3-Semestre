@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrilhaTech — Tecnologia ao seu alcance, para todos</title>
+    <meta name="description"
+        content="Blog inclusivo para quem tem dificuldade em aprender TI. Informações verídicas, diretas e incentivadoras para todos.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a2e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23e94560' font-family='Arial'%3E🚀%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="TrilhaTech — Página inicial">
+                🚀 Trilha<span>Tech</span>
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <ul class="nav-links" role="navigation">
+                <li><a href="pages/porque-ti.html">Por que TI?</a></li>
+                <li><a href="pages/areas.html">Áreas</a></li>
+                <li><a href="pages/como-comecar.html">Como Começar</a></li>
+                <li><a href="pages/inclusao-social.html">Inclusão Social</a></li>
+                <li><a href="pages/dicas.html">Dicas</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#login" class="btn btn-primario"
+                        style="padding:0.5rem 1.2rem;font-size:0.85rem;">Acessar</a></li>
+                <!-- Perfil na navbar (oculto até login) -->
+                <li id="navPerfil" style="display:none;">
+                    <a href="perfil.html" class="nav-perfil-link">
+                        <img id="navAvatar" src="" alt="Foto de perfil" class="nav-avatar">
+                        <span id="navNome"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <span class="badge">🌍 Projeto de Extensão Acadêmica</span>
+            <h1>Aprender <span>Tecnologia</span> é para <span>todo mundo</span> — inclusive você.</h1>
+            <p>Se você acha que TI é difícil demais, este blog foi feito para te provar o contrário. Com informações
+                reais e caminhos acessíveis para todos os públicos, incluindo quem tem baixa renda ou alguma
+                deficiência.</p>
+            <div class="btn-group">
+                <a href="#como-comecar" class="btn btn-primario">📘 Quero começar agora</a>
+                <a href="#por-que-ti" class="btn btn-secundario">📊 Ver dados do mercado</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="por-que-ti" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>📈 Por que escolher Tecnologia?</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Dados verídicos sobre o mercado de TI no Brasil e no mundo.</p>
+            </div>
+            <div class="cards-dados">
+                <div class="card-dado">
+                    <div class="icone">💼</div>
+                    <h3>420 mil</h3>
+                    <p>novas vagas de TI previstas no Brasil até 2025, segundo a Brasscom.</p>
+                    <span class="fonte">Fonte: Brasscom, 2024</span>
+                </div>
+                <div class="card-dado">
+                    <div class="icone">💰</div>
+                    <h3>R$ 3.200</h3>
+                    <p>média salarial inicial para desenvolvedor júnior no Brasil (CLT).</p>
+                    <span class="fonte">Fonte: Glassdoor, 2024</span>
+                </div>
+                <div class="card-dado">
+                    <div class="icone">🎓</div>
+                    <h3>67%</h3>
+                    <p>dos profissionais de TI no Brasil não possuem diploma na área.</p>
+                    <span class="fonte">Fonte: Pesquisa Stack Overflow, 2023</span>
+                </div>
+                <div class="card-dado">
+                    <div class="icone">🌐</div>
+                    <h3>Top 3</h3>
+                    <p>TI está entre as 3 áreas com maior empregabilidade no mundo (Fórum Econômico Mundial).</p>
+                    <span class="fonte">Fonte: WEF, 2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="areas" style="background:#f0f4f8;" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>🧭 Áreas da Tecnologia</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Você não precisa saber programar para entrar em TI. Conheça
+                    algumas áreas:</p>
+            </div>
+            <div class="areas-grid">
+                <div class="area-card">
+                    <div class="emoji">🖥️</div>
+                    <h4>Desenvolvimento Web</h4>
+                    <p>Criação de sites e aplicativos. Alta demanda e fácil de começar.</p>
+                </div>
+                <div class="area-card">
+                    <div class="emoji">📊</div>
+                    <h4>Análise de Dados</h4>
+                    <p>Interpretar informações para decisões. Usa Excel, SQL e Python básico.</p>
+                </div>
+                <div class="area-card">
+                    <div class="emoji">🎨</div>
+                    <h4>UX/UI Design</h4>
+                    <p>Design de interfaces. Foco em experiência do usuário, sem código pesado.</p>
+                </div>
+                <div class="area-card">
+                    <div class="emoji">🛡️</div>
+                    <h4>Suporte Técnico</h4>
+                    <p>Ajudar pessoas com problemas tech. Porta de entrada comum em TI.</p>
+                </div>
+                <div class="area-card">
+                    <div class="emoji">🤖</div>
+                    <h4>Inteligência Artificial</h4>
+                    <p>Área em explosão. Dá para começar com lógica simples e cursos gratuitos.</p>
+                </div>
+                <div class="area-card">
+                    <div class="emoji">📱</div>
+                    <h4>Mobile</h4>
+                    <p>Criação de apps para celular. Mercado gigante e em crescimento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-comecar" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>🗺️ Roteiro para Iniciantes</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Um caminho simples e direto para quem está começando do zero.
+                </p>
+            </div>
+            <div class="roteiro-lista">
+                <div class="passo">
+                    <div class="passo-numero">1</div>
+                    <div class="passo-conteudo">
+                        <h4>Descubra seu interesse</h4>
+                        <p>Explore as áreas acima. Veja vídeos no YouTube sobre cada uma. Não precisa decidir hoje — só
+                            entenda o que existe.</p>
+                    </div>
+                </div>
+                <div class="passo">
+                    <div class="passo-numero">2</div>
+                    <div class="passo-conteudo">
+                        <h4>Comece com lógica de programação</h4>
+                        <p>Use sites gratuitos como <strong>Portugol Studio</strong> ou <strong>Scratch</strong> (MIT).
+                            São visuais e feitos para quem nunca programou.</p>
+                    </div>
+                </div>
+                <div class="passo">
+                    <div class="passo-numero">3</div>
+                    <div class="passo-conteudo">
+                        <h4>Escolha uma linguagem amigável</h4>
+                        <p><strong>Python</strong> é a mais recomendada para iniciantes. Sintaxe simples, comunidade
+                            enorme e cursos gratuitos na internet.</p>
+                    </div>
+                </div>
+                <div class="passo">
+                    <div class="passo-numero">4</div>
+                    <div class="passo-conteudo">
+                        <h4>Pratique com projetos pequenos</h4>
+                        <p>Faça uma calculadora, um jogo simples. O aprendizado real vem da prática. Errar faz parte — é
+                            assim que se aprende.</p>
+                    </div>
+                </div>
+                <div class="passo">
+                    <div class="passo-numero">5</div>
+                    <div class="passo-conteudo">
+                        <h4>Conecte-se com a comunidade</h4>
+                        <p>Participe de grupos no Discord, Telegram, LinkedIn. Peça ajuda sem medo. A comunidade tech é
+                            uma das mais acolhedoras.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="inclusao-social" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>🤝 Inclusão Social: TI é para Todos</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Informações reais e caminhos para quem enfrenta barreiras
+                    financeiras, físicas ou sensoriais.</p>
+            </div>
+            <div class="cards-dados" style="margin-bottom: 2rem;">
+                <div class="card-dado">
+                    <div class="icone">🧑‍🤝‍🧑</div>
+                    <h3>18,6 milhões</h3>
+                    <p>de pessoas com deficiência no Brasil (8,4% da população), segundo o IBGE.</p><span
+                        class="fonte">Fonte: IBGE, 2023</span>
+                </div>
+                <div class="card-dado">
+                    <div class="icone">📉</div>
+                    <h3>26,6%</h3>
+                    <p>das Pessoas com Deficiência (PCDs) estão empregadas, menos da metade da taxa de pessoas sem
+                        deficiência.</p><span class="fonte">Fonte: IBGE, 2025</span>
+                </div>
+                <div class="card-dado">
+                    <div class="icone">💵</div>
+                    <h3>30% menor</h3>
+                    <p>é o rendimento médio do trabalho de pessoas com deficiência em relação à média nacional.</p><span
+                        class="fonte">Fonte: G1, dados do IBGE, 2023</span>
+                </div>
+                <div class="card-dado">
+                    <div class="icone">💡</div>
+                    <h3>63 mil</h3>
+                    <p>contratações de pessoas com deficiência foram registradas no Brasil em 2025.</p><span
+                        class="fonte">Fonte: Gov.br, 2025</span>
+                </div>
+            </div>
+            <div class="section-titulo">
+                <h2>🆓 Para Quem Tem Pouca Renda</h2>
+                <div class="linha"></div>
+            </div>
+            <p style="text-align:center;color:#555;margin-bottom:1.5rem;">Cursos e programas gratuitos que fornecem
+                equipamentos e conexão:</p>
+            <div class="roteiro-lista">
+                <div class="passo">
+                    <div class="passo-numero">1</div>
+                    <div class="passo-conteudo">
+                        <h4>Escola do Trabalhador 4.0</h4>
+                        <p>Parceria entre o Ministério do Trabalho e Microsoft. São 134 cursos online gratuitos, de
+                            Excel a Programação, acessíveis de qualquer lugar.</p>
+                    </div>
+                </div>
+                <div class="passo">
+                    <div class="passo-numero">2</div>
+                    <div class="passo-conteudo">
+                        <h4>Hackers do Bem</h4>
+                        <p>Programa com 25 mil vagas gratuitas para formação em cibersegurança, aberto a qualquer pessoa
+                            com Ensino Médio completo ou em andamento.</p>
+                    </div>
+                </div>
+                <div class="passo">
+                    <div class="passo-numero">3</div>
+                    <div class="passo-conteudo">
+                        <h4>Escola da Nuvem</h4>
+                        <p>Cursos gratuitos de computação em nuvem e Inteligência Artificial para pessoas desempregadas
+                            ou em subempregos, em parceria com a Univesp.</p>
+                    </div>
+                </div>
+                <div class="passo">
+                    <div class="passo-numero">4</div>
+                    <div class="passo-conteudo">
+                        <h4>Projetos para CadÚnico</h4>
+                        <p>Plataformas governamentais que oferecem cursos digitais gratuitos para quem está no Cadastro
+                            Único, com opções de IA e empreendedorismo.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-titulo" style="margin-top: 2rem;">
+                <h2>♿ Para Pessoas com Deficiência</h2>
+                <div class="linha"></div>
+            </div>
+            <div class="dicas-grid">
+                <div class="dica-card">
+                    <h4>🦽 Coordenação Motora</h4>
+                    <p>Use teclados com teclas grandes, mouses esféricos e softwares de comando por voz. Sites como o
+                        <strong>G1</strong> já destacam startups que desenvolveram alternativas sem teclado, por meio de
+                        sensores. A tecnologia consegue se adaptar ao seu corpo.
+                    </p>
+                </div>
+                <div class="dica-card">
+                    <h4>🦯 Deficiência Visual</h4>
+                    <p>Ferramentas gratuitas como o leitor de telas <strong>NVDA</strong> (para Windows) e o
+                        <strong>VoiceOver</strong> (em dispositivos Apple) permitem programar sem enxergar. O site do
+                        governo oferece guias de tecnologia assistiva com linha braile e soroban.
+                    </p>
+                </div>
+                <div class="dica-card">
+                    <h4>🦻 Deficiência Auditiva</h4>
+                    <p>A área de desenvolvimento é super visual, ideal para quem tem perda auditiva. Use a extensão
+                        <strong>VLibras</strong> no computador (tradutor de sites para Libras) e participe de
+                        comunidades de devs surdos no Telegram.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dicas" style="background:#fef9f4;" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>💡 Superando as Dificuldades</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Estratégias reais para quem sente que "não leva jeito" para
+                    tecnologia.</p>
+            </div>
+            <div class="dicas-grid">
+                <div class="dica-card">
+                    <h4>🧠 Não é sobre inteligência, é sobre constância</h4>
+                    <p>Estudos mostram que a prática consistente (mesmo 30 min/dia) supera o "talento natural". A
+                        neuroplasticidade permite que qualquer cérebro aprenda lógica.</p>
+                </div>
+                <div class="dica-card">
+                    <h4>🐢 Vá no seu ritmo</h4>
+                    <p>Não compare seu capítulo 1 com o capítulo 20 de outra pessoa. Cada um tem uma jornada. O
+                        importante é não parar.</p>
+                </div>
+                <div class="dica-card">
+                    <h4>🔁 Repetição e revisão</h4>
+                    <p>Rever o mesmo conteúdo várias vezes é normal. Use flashcards, mapas mentais e ensine o que
+                        aprendeu para fixar melhor.</p>
+                </div>
+                <div class="dica-card">
+                    <h4>🤝 Peça ajuda sem vergonha</h4>
+                    <p>Stack Overflow, fóruns e grupos de estudo existem para isso. Nenhuma pergunta é "idiota". Todos
+                        já estiveram no seu lugar.</p>
+                </div>
+                <div class="dica-card">
+                    <h4>📵 Menos distrações, mais foco</h4>
+                    <p>Desligue notificações. Use a técnica Pomodoro (25 min de foco, 5 de descanso). O cérebro aprende
+                        melhor em blocos curtos.</p>
+                </div>
+                <div class="dica-card">
+                    <h4>🎯 Celebre pequenas vitórias</h4>
+                    <p>Conseguiu fazer um "Hello World"? Isso é uma conquista. Cada passo merece reconhecimento. A
+                        motivação vem do progresso visível.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>🌟 Histórias de Quem Chegou Lá</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Pessoas reais que superaram dificuldades e ingressaram em TI.
+                </p>
+            </div>
+            <div class="depoimentos-grid">
+                <div class="depoimento">
+                    <p>"Eu mal sabia ligar um computador aos 30 anos. Comecei com lógica no celular. Hoje sou
+                        desenvolvedora front-end e trabalho para uma startup."</p>
+                    <div class="autor">Ana Carla, 34 anos</div>
+                    <div class="cargo">Desenvolvedora Front-End • São Paulo</div>
+                </div>
+                <div class="depoimento">
+                    <p>"Reprovei em matemática no ensino médio. Achava que TI não era para mim. Descobri UX Design e me
+                        apaixonei. Hoje ganho mais do que imaginava."</p>
+                    <div class="autor">Lucas Mendes, 27 anos</div>
+                    <div class="cargo">UX Designer • Recife</div>
+                </div>
+                <div class="depoimento">
+                    <p>"Trabalhava como atendente e estudava à noite com vídeos gratuitos. Levei 1 ano para conseguir
+                        meu primeiro estágio em suporte. Agora sou analista de dados."</p>
+                    <div class="autor">Juliana Souza, 41 anos</div>
+                    <div class="cargo">Analista de Dados • Belo Horizonte</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="login" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>🔐 Acesse sua Conta</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Salve seu progresso e receba recomendações personalizadas.</p>
+            </div>
+            <div class="login-area">
+                <div class="login-card">
+                    <h3>Já tenho cadastro</h3>
+                    <form id="formLogin">
+                        <input type="email" id="loginEmail" placeholder="Seu e-mail" required>
+                        <input type="password" id="loginSenha" placeholder="Sua senha" required>
+                        <button type="submit" class="btn btn-primario">Entrar</button>
+                    </form>
+                    <p style="margin-top:0.8rem;">
+                        <a href="recuperar-senha.html"
+                            style="color:var(--laranja-destaque);text-decoration:none;font-size:0.9rem;">Esqueci minha
+                            senha</a>
+                    </p>
+                    <p id="loginMsg" style="margin-top:1rem;font-weight:500;"></p>
+                </div>
+                <div class="login-card">
+                    <h3>Quero me cadastrar</h3>
+                    <form id="formCadastro">
+                        <input type="email" id="cadEmail" placeholder="Seu e-mail" required>
+                        <input type="password" id="cadSenha" placeholder="Crie uma senha forte" required>
+                        <p id="senhaFeedback"
+                            style="font-size:0.8rem;color:#e94560;margin-top:-0.5rem;margin-bottom:0.5rem;"></p>
+                        <!-- Upload de foto / avatar -->
+                        <label for="cadFoto" class="upload-label">📷 Escolher foto de perfil</label>
+                        <input type="file" id="cadFoto" accept="image/*" style="display:none;">
+                        <div id="previewFoto" class="preview-foto"></div>
+                        <button type="submit" class="btn btn-primario">Cadastrar</button>
+                    </form>
+                    <p id="cadMsg" style="margin-top:1rem;font-weight:500;"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" style="background:#f5f7fa;" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>❓ Perguntas Frequentes</h2>
+                <div class="linha"></div>
+            </div>
+            <div class="faq-lista">
+                <div class="faq-item"><button class="faq-pergunta" aria-expanded="false">Preciso ser bom em matemática
+                        para entrar em TI?<span class="seta">▼</span></button>
+                    <div class="faq-resposta">
+                        <p>Não necessariamente. Áreas como desenvolvimento web, UX design e suporte técnico exigem mais
+                            lógica do que matemática avançada. A matemática pesada aparece mais em inteligência
+                            artificial, ciência de dados e computação gráfica — e mesmo assim, pode ser aprendida aos
+                            poucos.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-pergunta" aria-expanded="false">Dá para aprender TI sem
+                        faculdade?<span class="seta">▼</span></button>
+                    <div class="faq-resposta">
+                        <p>Sim. 67% dos profissionais de TI no Brasil não têm diploma na área (Stack Overflow, 2023).
+                            Cursos online, bootcamps e portfólio prático são muito valorizados. Empresas como Google,
+                            Apple e IBM já não exigem diploma para várias vagas tech.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-pergunta" aria-expanded="false">Quanto tempo leva para
+                        conseguir o primeiro emprego?<span class="seta">▼</span></button>
+                    <div class="faq-resposta">
+                        <p>Depende da dedicação. Em média, de 6 meses a 1 ano estudando consistentemente (2-3h/dia) já é
+                            possível conseguir um estágio ou vaga júnior. Há relatos de pessoas que conseguiram em 4
+                            meses com bootcamps intensivos.</p>
+                    </div>
+                </div>
+                <div class="faq-item"><button class="faq-pergunta" aria-expanded="false">E se eu me sentir velho(a) para
+                        começar?<span class="seta">▼</span></button>
+                    <div class="faq-resposta">
+                        <p>TI é uma das áreas com menos etarismo. Muitos profissionais migram após os 40, 50 anos. A
+                            maturidade traz habilidades valorizadas: comunicação, resiliência e visão de negócio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO COM FORMSPREE (ENVIO REAL DE E-MAIL) -->
+    <section id="contato" class="fade-in">
+        <div class="container">
+            <div class="section-titulo">
+                <h2>📬 Fale com a Gente</h2>
+                <div class="linha"></div>
+                <p style="color:#666;margin-top:0.5rem;">Tem dúvidas, sugestões ou quer compartilhar sua história?
+                    Escreva para nós.</p>
+            </div>
+            <div class="contato-area">
+                <div class="contato-info">
+                    <h3>Nossos canais</h3>
+                    <p>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#EA4335"
+                            style="vertical-align:middle;margin-right:6px;">
+                            <path
+                                d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" />
+                        </svg>
+                        <strong>E-mail:</strong> contato@trilhatech.org
+                    </p>
+                    <p>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#25D366"
+                            style="vertical-align:middle;margin-right:6px;">
+                            <path
+                                d="M19.05 4.91C17.18 3.03 14.69 2 12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2 22L7.35 20.55C8.78 21.28 10.38 21.68 12.04 21.68C17.5 21.68 21.95 17.23 21.95 11.77C21.95 9.12 20.92 6.64 19.05 4.91ZM12.04 20.18C10.56 20.18 9.12 19.78 7.87 19.04L7.46 18.79L4.25 19.65L5.14 16.56L4.87 16.13C3.99 14.79 3.52 13.23 3.52 11.64C3.52 6.98 7.35 3.15 12.04 3.15C14.31 3.15 16.44 4.04 18.05 5.65C19.66 7.26 20.55 9.39 20.55 11.64C20.55 16.3 16.72 20.18 12.04 20.18ZM16.59 14.23C16.34 14.1 15.1 13.5 14.88 13.42C14.66 13.34 14.5 13.3 14.34 13.55C14.18 13.8 13.71 14.36 13.57 14.52C13.43 14.68 13.29 14.7 13.04 14.57C12.79 14.44 11.99 14.18 11.05 13.33C10.3 12.66 9.8 11.83 9.66 11.58C9.52 11.33 9.65 11.2 9.78 11.07C9.89 10.96 10.03 10.78 10.16 10.63C10.29 10.48 10.34 10.37 10.43 10.2C10.52 10.03 10.48 9.88 10.42 9.75C10.36 9.62 9.88 8.43 9.68 7.95C9.49 7.49 9.3 7.55 9.15 7.54C9.01 7.53 8.85 7.53 8.69 7.53C8.53 7.53 8.27 7.6 8.05 7.87C7.83 8.14 7.23 8.69 7.23 9.82C7.23 10.95 8.07 12.04 8.19 12.2C8.31 12.36 9.84 14.73 12.2 15.75C13.58 16.35 14.12 16.4 14.82 16.3C15.24 16.22 16.22 15.69 16.42 15.17C16.62 14.65 16.62 14.2 16.56 14.1C16.5 14 16.34 14.23 16.59 14.23Z" />
+                        </svg>
+                        <strong>WhatsApp:</strong> (11) 91234-5678
+                    </p>
+                    <p>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#0A66C2"
+                            style="vertical-align:middle;margin-right:6px;">
+                            <path
+                                d="M19 3C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19ZM18.5 18.5V13.2C18.5 11.93 18.1 11 16.8 11C16.1 11 15.6 11.4 15.4 11.8H15.3V11.1H13.8V18.5H15.5V13.6C15.5 13 15.9 12.5 16.5 12.5C17.1 12.5 17.2 12.9 17.2 13.7V18.5H18.5ZM10.3 18.5V11.1H8.5V18.5H10.3ZM10.3 9.5C10.3 9.035 10.2 8.645 10 8.335C9.8 8.035 9.5 7.8 9.1 7.665C8.7 7.53 8.3 7.5 7.9 7.58C7.5 7.66 7.1 7.84 6.8 8.1C6.5 8.36 6.3 8.7 6.2 9.08C6.1 9.46 6.1 9.88 6.2 10.28C6.3 10.68 6.5 11.04 6.8 11.3C7.1 11.56 7.5 11.72 7.9 11.78C8.3 11.84 8.7 11.8 9.1 11.66C9.5 11.52 9.8 11.28 10 10.98C10.2 10.68 10.3 10.3 10.3 9.5ZM8.5 9.5C8.5 9.035 8.6 8.645 8.8 8.335C9 8.035 9.3 7.8 9.7 7.665C10.1 7.53 10.5 7.5 10.9 7.58C11.3 7.66 11.7 7.84 12 8.1C12.3 8.36 12.5 8.7 12.6 9.08C12.7 9.46 12.7 9.88 12.6 10.28C12.5 10.68 12.3 11.04 12 11.3C11.7 11.56 11.3 11.72 10.9 11.78C10.5 11.84 10.1 11.8 9.7 11.66C9.3 11.52 9 11.28 8.8 10.98C8.6 10.68 8.5 10.3 8.5 9.5Z" />
+                        </svg>
+                        <strong>LinkedIn:</strong> /trilhatech
+                    </p>
+                    <p>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#E4405F"
+                            style="vertical-align:middle;margin-right:6px;">
+                            <path
+                                d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2ZM7.6 4C5.61 4 4 5.61 4 7.6V16.4C4 18.39 5.61 20 7.6 20H16.4C18.39 20 20 18.39 20 16.4V7.6C20 5.61 18.39 4 16.4 4H7.6ZM17.25 5.5C17.94 5.5 18.5 6.06 18.5 6.75C18.5 7.44 17.94 8 17.25 8C16.56 8 16 7.44 16 6.75C16 6.06 16.56 5.5 17.25 5.5ZM12 7C14.76 7 17 9.24 17 12C17 14.76 14.76 17 12 17C9.24 17 7 14.76 7 12C7 9.24 9.24 7 12 7ZM12 9C10.34 9 9 10.34 9 12C9 13.66 10.34 15 12 15C13.66 15 15 13.66 15 12C15 10.34 13.66 9 12 9Z" />
+                        </svg>
+                        <strong>Instagram:</strong> @trilha.tech
+                    </p>
+                    <p style="margin-top:1rem;">📍 <strong>Endereço:</strong> R. George Smith, 122 - Lapa, São Paulo -
+                        SP, 05074-010</p>
+                    <!-- Mapa com GPS real -->
+                    <div class="mapa-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.2!2d-46.707!3d-23.521!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cef8c6d6b6b6b6b%3A0x6b6b6b6b6b6b6b6b!2sR.%20George%20Smith%2C%20122%20-%20Lapa%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005074-010!5e0!3m2!1spt-BR!2sbr!4v1690000000000"
+                            width="100%" height="200" style="border:0;border-radius:12px;margin-top:0.5rem;"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            title="Mapa de localização do TrilhaTech"></iframe>
+                    </div>
+                </div>
+                <div class="contato-form">
+                    <!-- FORMULÁRIO COM ENVIO REAL VIA FORMSPREE -->
+                    <form id="formContato" action="https://formspree.io/f/{SEU_FORM_ID}" method="POST">
+                        <input type="text" name="nome" id="nomeContato" placeholder="Seu nome" required>
+                        <input type="email" name="email" id="emailContato" placeholder="Seu e-mail" required>
+                        <input type="text" name="_subject" value="Nova mensagem do TrilhaTech" style="display:none;">
+                        <textarea name="mensagem" id="mensagemContato" rows="4" placeholder="Sua mensagem"
+                            required></textarea>
+                        <button type="submit" class="btn btn-primario">Enviar mensagem ✉️</button>
+                    </form>
+                    <p id="contatoMsg" style="margin-top:1rem;font-weight:500;"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter">
+        <div class="container">
+            <div class="newsletter">
+                <h3>📬 Fique por dentro</h3>
+                <p>Receba conteúdos gratuitos, dicas e histórias inspiradoras diretamente no seu e-mail.</p>
+                <form class="newsletter-form" id="formNewsletter" action="https://formspree.io/f/{SEU_FORM_ID}"
+                    method="POST">
+                    <input type="email" name="email" id="emailInput" placeholder="Seu melhor e-mail" required
+                        aria-label="E-mail para newsletter">
+                    <input type="text" name="_subject" value="Nova assinatura na Newsletter TrilhaTech"
+                        style="display:none;">
+                    <button type="submit" class="btn btn-primario">Inscrever-se 🚀</button>
+                </form>
+                <p class="msg-sucesso" id="msgSucesso">✅ Inscrição realizada com sucesso! Bem-vindo(a) à trilha!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>🚀 TrilhaTech</h4>
+                <p>Projeto de Extensão Acadêmica • Feito com 💙 para ajudar o próximo.</p>
+                <p style="margin-top:0.5rem;">Tecnologia é para todos. Acredite no seu potencial.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="#por-que-ti">Por que TI?</a>
+                <a href="#areas">Áreas da Tecnologia</a>
+                <a href="#como-comecar">Como Começar</a>
+                <a href="#inclusao-social">Inclusão Social</a>
+            </div>
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <a href="#faq">Perguntas Frequentes</a>
+                <a href="#contato">Fale Conosco</a>
+                <a href="#login">Minha Conta</a>
+                <a href="#newsletter">Newsletter</a>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="mailto:contato@trilhatech.org" aria-label="Enviar e-mail para TrilhaTech" target="_blank"
+                        rel="noopener">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"
+                                fill="#EA4335" />
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/5511912345678" aria-label="Falar no WhatsApp" target="_blank" rel="noopener">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M19.05 4.91C17.18 3.03 14.69 2 12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2 22L7.35 20.55C8.78 21.28 10.38 21.68 12.04 21.68C17.5 21.68 21.95 17.23 21.95 11.77C21.95 9.12 20.92 6.64 19.05 4.91ZM12.04 20.18C10.56 20.18 9.12 19.78 7.87 19.04L7.46 18.79L4.25 19.65L5.14 16.56L4.87 16.13C3.99 14.79 3.52 13.23 3.52 11.64C3.52 6.98 7.35 3.15 12.04 3.15C14.31 3.15 16.44 4.04 18.05 5.65C19.66 7.26 20.55 9.39 20.55 11.64C20.55 16.3 16.72 20.18 12.04 20.18ZM16.59 14.23C16.34 14.1 15.1 13.5 14.88 13.42C14.66 13.34 14.5 13.3 14.34 13.55C14.18 13.8 13.71 14.36 13.57 14.52C13.43 14.68 13.29 14.7 13.04 14.57C12.79 14.44 11.99 14.18 11.05 13.33C10.3 12.66 9.8 11.83 9.66 11.58C9.52 11.33 9.65 11.2 9.78 11.07C9.89 10.96 10.03 10.78 10.16 10.63C10.29 10.48 10.34 10.37 10.43 10.2C10.52 10.03 10.48 9.88 10.42 9.75C10.36 9.62 9.88 8.43 9.68 7.95C9.49 7.49 9.3 7.55 9.15 7.54C9.01 7.53 8.85 7.53 8.69 7.53C8.53 7.53 8.27 7.6 8.05 7.87C7.83 8.14 7.23 8.69 7.23 9.82C7.23 10.95 8.07 12.04 8.19 12.2C8.31 12.36 9.84 14.73 12.2 15.75C13.58 16.35 14.12 16.4 14.82 16.3C15.24 16.22 16.22 15.69 16.42 15.17C16.62 14.65 16.62 14.2 16.56 14.1C16.5 14 16.34 14.23 16.59 14.23Z"
+                                fill="#25D366" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/company/trilhatech" aria-label="Perfil no LinkedIn"
+                        target="_blank" rel="noopener">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M19 3C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19ZM18.5 18.5V13.2C18.5 11.93 18.1 11 16.8 11C16.1 11 15.6 11.4 15.4 11.8H15.3V11.1H13.8V18.5H15.5V13.6C15.5 13 15.9 12.5 16.5 12.5C17.1 12.5 17.2 12.9 17.2 13.7V18.5H18.5ZM10.3 18.5V11.1H8.5V18.5H10.3ZM10.3 9.5C10.3 9.035 10.2 8.645 10 8.335C9.8 8.035 9.5 7.8 9.1 7.665C8.7 7.53 8.3 7.5 7.9 7.58C7.5 7.66 7.1 7.84 6.8 8.1C6.5 8.36 6.3 8.7 6.2 9.08C6.1 9.46 6.1 9.88 6.2 10.28C6.3 10.68 6.5 11.04 6.8 11.3C7.1 11.56 7.5 11.72 7.9 11.78C8.3 11.84 8.7 11.8 9.1 11.66C9.5 11.52 9.8 11.28 10 10.98C10.2 10.68 10.3 10.3 10.3 9.5ZM8.5 9.5C8.5 9.035 8.6 8.645 8.8 8.335C9 8.035 9.3 7.8 9.7 7.665C10.1 7.53 10.5 7.5 10.9 7.58C11.3 7.66 11.7 7.84 12 8.1C12.3 8.36 12.5 8.7 12.6 9.08C12.7 9.46 12.7 9.88 12.6 10.28C12.5 10.68 12.3 11.04 12 11.3C11.7 11.56 11.3 11.72 10.9 11.78C10.5 11.84 10.1 11.8 9.7 11.66C9.3 11.52 9 11.28 8.8 10.98C8.6 10.68 8.5 10.3 8.5 9.5Z"
+                                fill="#0A66C2" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/trilha.tech" aria-label="Perfil no Instagram" target="_blank"
+                        rel="noopener">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2ZM7.6 4C5.61 4 4 5.61 4 7.6V16.4C4 18.39 5.61 20 7.6 20H16.4C18.39 20 20 18.39 20 16.4V7.6C20 5.61 18.39 4 16.4 4H7.6ZM17.25 5.5C17.94 5.5 18.5 6.06 18.5 6.75C18.5 7.44 17.94 8 17.25 8C16.56 8 16 7.44 16 6.75C16 6.06 16.56 5.5 17.25 5.5ZM12 7C14.76 7 17 9.24 17 12C17 14.76 14.76 17 12 17C9.24 17 7 14.76 7 12C7 9.24 9.24 7 12 7ZM12 9C10.34 9 9 10.34 9 12C9 13.66 10.34 15 12 15C13.66 15 15 13.66 15 12C15 10.34 13.66 9 12 9Z"
+                                fill="#E4405F" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top:2rem; border-top:1px solid #334; padding-top:1.5rem;">
+            <p style="font-size:0.75rem;">&copy; 2026 TrilhaTech. Informações verificadas em fontes públicas (Brasscom,
+                Glassdoor, Stack Overflow, WEF, IBGE, Gov.br).</p>
+        </div>
+    </footer>
+
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo">⬆</button>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

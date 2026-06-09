@@ -1,0 +1,13 @@
+.roteiro-lista .passo {
+    align-items: flex-start;
+}
+
+.roteiro-lista .passo-conteudo p {
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .roteiro-lista {
+        gap: 1rem;
+    }
+}

@@ -1,0 +1,18 @@
+.depoimentos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.2rem;
+}
+
+.card-dado .icone {
+    font-size: 2.4rem;
+}
+
+@media (max-width: 768px) {
+    .cards-dados {
+        grid-template-columns: 1fr;
+    }
+    .dicas-grid {
+        grid-template-columns: 1fr;
+    }
+}

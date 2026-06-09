@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inclusão Social — TrilhaTech</title>
+    <meta name="description" content="Como a tecnologia pode ser acessível a todos: recursos, iniciativas e histórias inspiradoras.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a2e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23e94560' font-family='Arial'%3E🚀%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-inclusao-social.css">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <div class="nav-container">
+            <a href="../index.html" class="logo" aria-label="TrilhaTech — Página inicial">🚀 Trilha<span>Tech</span></a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <ul class="nav-links" role="navigation">
+                <li><a href="porque-ti.html">Por que TI?</a></li>
+                <li><a href="areas.html">Áreas</a></li>
+                <li><a href="como-comecar.html">Como Começar</a></li>
+                <li><a href="inclusao-social.html">Inclusão Social</a></li>
+                <li><a href="dicas.html">Dicas</a></li>
+                <li><a href="../index.html#faq">FAQ</a></li>
+                <li><a href="../index.html#login" class="btn btn-primario" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Acessar</a></li>
+                <!-- Perfil na navbar (oculto até login) -->
+                <li id="navPerfil" style="display:none;">
+                    <a href="../perfil.html" class="nav-perfil-link">
+                        <img id="navAvatar" src="" alt="Foto de perfil" class="nav-avatar">
+                        <span id="navNome"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <span class="badge">♿ Acesso para todos</span>
+                <h1>Inclusão Social: <span>TI é para Todos</span></h1>
+                <p>Histórias, recursos e caminhos práticos para tornar a tecnologia acessível independentemente de
+                    condição financeira, gênero, idade ou deficiência.</p>
+                <div class="btn-group">
+                    <a href="#recursos" class="btn btn-primario">Recursos gratuitos</a>
+                    <a href="#projetos" class="btn btn-secundario">Projetos sociais</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="mensagem" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Por que inclusão importa?</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">A tecnologia tem o poder de reduzir desigualdades quando
+                        é pensada para todos.</p>
+                </div>
+
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <div class="icone">🌍</div>
+                        <h3>Tecnologia como ferramenta social</h3>
+                        <p>Plataformas e soluções digitais ampliam acesso a serviços, educação e trabalho.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">🤝</div>
+                        <h3>Oportunidades reais</h3>
+                        <p>Formação, trabalho remoto e políticas públicas podem gerar inclusão econômica.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">♿</div>
+                        <h3>Acessibilidade digital</h3>
+                        <p>Web acessível beneficia pessoas com deficiência e melhora a experiência para todos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="estatisticas" style="background:#f5f7fa;" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Dados que importam</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">Números que mostram lacunas e oportunidades.</p>
+                </div>
+
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <div class="icone">🧑‍🤝‍🧑</div>
+                        <h3>18,6 milhões</h3>
+                        <p>Pessoas com deficiência no Brasil (IBGE) — inclusão digital é urgente.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">💼</div>
+                        <h3>26,6%</h3>
+                        <p>Taxa de emprego para PCDs — abaixo da média nacional, há trabalho a ser feito.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">💡</div>
+                        <h3>30% menor</h3>
+                        <p>Rendimento médio de PCDs comparado à média — inclusão também é justiça salarial.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recursos" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Recursos e cursos gratuitos</h2>
+                    <div class="linha"></div>
+                </div>
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <h3>Plataformas públicas</h3>
+                        <p>Escola do Trabalhador 4.0, Escola da Nuvem, Gov.br — cursos e certificações gratuitos.</p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Ferramentas de acessibilidade</h3>
+                        <p>NVDA, VoiceOver, VLibras e leitores de tela que possibilitam aprendizado sem barreiras.</p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Programas sociais</h3>
+                        <p>Hackers do Bem, projetos comunitários e ONGs que oferecem formação e equipamentos.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top:1.5rem; text-align:center;">
+                    <a href="como-comecar.html" class="btn btn-primario">Comece a estudar</a>
+                    <a href="#projetos" class="btn btn-secundario" style="margin-left:0.8rem;">Ver projetos</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" style="background:#fef9f4;" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Projetos e comunidades</h2>
+                    <div class="linha"></div>
+                </div>
+
+                <div class="dicas-grid">
+                    <div class="dica-card">
+                        <h4>Projetos que capacitam</h4>
+                        <p>Iniciativas locais e nacionais que fornecem cursos, mentoria e equipamentos.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Comunidades acolhedoras</h4>
+                        <p>Grupos de estudo, meetups e canais com foco em inclusão que oferecem suporte contínuo.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Voluntariado e impacto</h4>
+                        <p>Contribuir em projetos sociais é uma forma prática de aprender e gerar impacto real.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Histórias que inspiram</h2>
+                    <div class="linha"></div>
+                </div>
+                <div class="depoimentos-grid">
+                    <div class="depoimento">
+                        <p>"Comecei sem computador e hoje trabalho remotamente como desenvolvedor. A comunidade me
+                            apoiou."</p>
+                        <div class="autor">Mariana, 29 anos</div>
+                        <div class="cargo">Desenvolvedora Front-End</div>
+                    </div>
+                    <div class="depoimento">
+                        <p>"Usei leitores de tela e cursos gratuitos para aprender Python. Hoje dou aulas para outras
+                            pessoas com deficiência visual."</p>
+                        <div class="autor">Carlos, 35 anos</div>
+                        <div class="cargo">Instrutor e Palestrante</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="fade-in">
+            <div class="container" style="text-align:center;">
+                <h3 style="color:var(--azul-profundo);">A tecnologia transforma vidas — comece hoje</h3>
+                <p style="color:#555;max-width:800px;margin:0.8rem auto 1.2rem;">Se precisa de orientação, nossos
+                    recursos e comunidades estão aqui para ajudar. Não espere pela perfeição — comece com um passo.</p>
+                <a href="como-comecar.html" class="btn btn-primario">Ver o roteiro para iniciantes</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>🚀 TrilhaTech</h4>
+                <p>Projeto de Extensão Acadêmica • Feito com 💙 para ajudar o próximo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="../index.html#por-que-ti">Por que TI?</a>
+                <a href="../index.html#areas">Áreas da Tecnologia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <a href="../index.html#faq">Perguntas Frequentes</a>
+                <a href="../index.html#contato">Fale Conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="mailto:contato@trilhatech.org" aria-label="Enviar e-mail" target="_blank" rel="noopener"></a>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top:2rem; border-top:1px solid #334; padding-top:1.5rem;">
+            <p style="font-size:0.75rem;">&copy; 2026 TrilhaTech. Conteúdo com foco em inclusão e acessibilidade.</p>
+        </div>
+    </footer>
+
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo">⬆</button>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Como começar — TrilhaTech</title>
+    <meta name="description" content="Roteiro completo e prático para iniciantes em tecnologia: passos, ferramentas e dicas.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a2e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23e94560' font-family='Arial'%3E🚀%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-como-comecar.css">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <div class="nav-container">
+            <a href="../index.html" class="logo" aria-label="TrilhaTech — Página inicial">🚀 Trilha<span>Tech</span></a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <ul class="nav-links" role="navigation">
+                <li><a href="porque-ti.html">Por que TI?</a></li>
+                <li><a href="areas.html">Áreas</a></li>
+                <li><a href="como-comecar.html">Como Começar</a></li>
+                <li><a href="inclusao-social.html">Inclusão Social</a></li>
+                <li><a href="dicas.html">Dicas</a></li>
+                <li><a href="../index.html#faq">FAQ</a></li>
+                <li><a href="../index.html#login" class="btn btn-primario" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Acessar</a></li>
+                <!-- Perfil na navbar (oculto até login) -->
+                <li id="navPerfil" style="display:none;">
+                    <a href="../perfil.html" class="nav-perfil-link">
+                        <img id="navAvatar" src="" alt="Foto de perfil" class="nav-avatar">
+                        <span id="navNome"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <span class="badge">🚀 Roteiro</span>
+                <h1>Como <span>Começar</span> na Tecnologia</h1>
+                <p>Um guia passo a passo, pensado para quem nunca programou e quer construir uma carreira na área de TI.</p>
+                <div class="btn-group">
+                    <a href="#roadmap" class="btn btn-primario">Ver o roadmap</a>
+                    <a href="areas.html" class="btn btn-secundario">Explorar áreas</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="intro" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Comece do jeito certo</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">Este roteiro prioriza clareza, prática e pequenos projetos para
+                        acelerar seu aprendizado com foco em empregabilidade.</p>
+                </div>
+                <p style="max-width:900px;margin:0 auto;color:#444;">Siga as etapas com constância — 30 minutos por dia já geram progresso real.</p>
+            </div>
+        </section>
+
+        <section id="roadmap" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Roadmap para Iniciantes</h2>
+                    <div class="linha"></div>
+                </div>
+
+                <div class="roteiro-lista">
+                    <div class="passo">
+                        <div class="passo-numero">1</div>
+                        <div class="passo-conteudo">
+                            <h4>Entender o que é a área de TI</h4>
+                            <p>Conheça as frentes principais: desenvolvimento, dados, infra, UX e segurança. Pesquise
+                                vagas e veja o dia a dia de profissionais.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">2</div>
+                        <div class="passo-conteudo">
+                            <h4>Escolher uma área da tecnologia</h4>
+                            <p>Experimente tutoriais rápidos para sentir afinidade — front-end, dados, mobile, etc. Não
+                                precisa ser definitivo, só escolha um ponto de partida.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">3</div>
+                        <div class="passo-conteudo">
+                            <h4>Aprender lógica de programação</h4>
+                            <p>Faça exercícios de lógica e algoritmos básicos em sites educativos e com Portugol/Scratch.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">4</div>
+                        <div class="passo-conteudo">
+                            <h4>Escolher primeiras linguagens</h4>
+                            <p>Para web: HTML/CSS/JS. Para dados: Python. Para mobile: Flutter/Kotlin/Swift. Comece com uma.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">5</div>
+                        <div class="passo-conteudo">
+                            <h4>Aprender HTML, CSS e JavaScript</h4>
+                            <p>Domine o básico de web; crie páginas e pequenos projetos interativos.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">6</div>
+                        <div class="passo-conteudo">
+                            <h4>Criar primeiros projetos</h4>
+                            <p>Portfolio inicial: uma landing page, um formulário funcional e um pequeno app de tarefas.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">7</div>
+                        <div class="passo-conteudo">
+                            <h4>Aprender Git e GitHub</h4>
+                            <p>Versionamento é essencial: crie repositórios, faça commits e publique seus projetos.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">8</div>
+                        <div class="passo-conteudo">
+                            <h4>Criar portfólio</h4>
+                            <p>Documente seus projetos, explique decisões técnicas e inclua links e screenshots.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">9</div>
+                        <div class="passo-conteudo">
+                            <h4>Estudar banco de dados</h4>
+                            <p>Conceitos de SQL, modelagem e práticas básicas de bancos relacionais e NoSQL.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">10</div>
+                        <div class="passo-conteudo">
+                            <h4>Aprender frameworks</h4>
+                            <p>Aprenda pelo menos um framework relevante para sua área (React, Node, Django, Flutter).</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">11</div>
+                        <div class="passo-conteudo">
+                            <h4>Participar de comunidades</h4>
+                            <p>Grupos no Discord/Telegram, meetups e fóruns aceleram aprendizado e oferecem suporte.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">12</div>
+                        <div class="passo-conteudo">
+                            <h4>Fazer networking</h4>
+                            <p>Conecte-se com profissionais no LinkedIn, peça feedback e participe de projetos colaborativos.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">13</div>
+                        <div class="passo-conteudo">
+                            <h4>Procurar estágio ou vagas júnior</h4>
+                            <p>Candidate-se com um portfólio sólido, prepare-se para entrevistas técnicas e mostre projetos.</p>
+                        </div>
+                    </div>
+
+                    <div class="passo">
+                        <div class="passo-numero">14</div>
+                        <div class="passo-conteudo">
+                            <h4>Continuar evoluindo constantemente</h4>
+                            <p>Aprendizado contínuo, certificações e projetos mantêm sua carreira em crescimento.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top:1.5rem;">
+                    <h3>Dicas rápidas</h3>
+                    <ul style="color:#444;margin-top:0.6rem;">
+                        <li>Estude em blocos pequenos e consistentes (Pomodoro).</li>
+                        <li>Pratique com projetos reais — mesmo simples — para fixar conhecimento.</li>
+                        <li>Evite pular fundamentos; lógica e Git são essenciais.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="extras" style="background:#fef9f4;" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Recursos e ferramentas recomendadas</h2>
+                    <div class="linha"></div>
+                </div>
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <h3>Plataformas</h3>
+                        <p>FreeCodeCamp, Coursera, Alura, Udemy, Origamid — escolha conteúdos práticos e com projetos.</p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Ferramentas</h3>
+                        <p>VS Code, Git, GitHub, Figma (para design), ferramentas de debug e consoles do navegador.</p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Portfólio</h3>
+                        <p>Inclua 3 projetos bem documentados, README claro, screenshots e link para o código.</p>
+                    </div>
+                </div>
+                <div style="text-align:center;margin-top:1.5rem;">
+                    <a href="areas.html" class="btn btn-primario">Escolher uma área</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>🚀 TrilhaTech</h4>
+                <p>Projeto de Extensão Acadêmica • Feito com 💙 para ajudar o próximo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="../index.html#por-que-ti">Por que TI?</a>
+                <a href="../index.html#areas">Áreas da Tecnologia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <a href="../index.html#faq">Perguntas Frequentes</a>
+                <a href="../index.html#contato">Fale Conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="mailto:contato@trilhatech.org" aria-label="Enviar e-mail" target="_blank" rel="noopener"></a>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top:2rem; border-top:1px solid #334; padding-top:1.5rem;">
+            <p style="font-size:0.75rem;">&copy; 2026 TrilhaTech.</p>
+        </div>
+    </footer>
+
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo">⬆</button>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

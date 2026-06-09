@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrilhaTech — Recuperar Senha</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a2e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23e94560' font-family='Arial'%3E🚀%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .recuperar-container {
+            max-width: 450px;
+            margin: 4rem auto;
+            padding: 2rem;
+            background: #fff;
+            border-radius: var(--raio-borda);
+            box-shadow: var(--sombra);
+            text-align: center;
+        }
+
+        .recuperar-container h2 {
+            color: var(--azul-profundo);
+            margin-bottom: 1.5rem;
+        }
+
+        .recuperar-container input {
+            display: block;
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border-radius: 50px;
+            border: 1px solid #ddd;
+            font-size: 0.95rem;
+            outline: none;
+            transition: var(--transicao);
+        }
+
+        .recuperar-container input:focus {
+            border-color: var(--laranja-destaque);
+            box-shadow: 0 0 0 3px rgba(233, 68, 96, 0.15);
+        }
+
+        .recuperar-container .btn {
+            margin-top: 0.5rem;
+        }
+
+        #feedbackSenha {
+            font-size: 0.8rem;
+            margin-top: -0.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--laranja-destaque);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="TrilhaTech — Página inicial">
+                🚀 Trilha<span>Tech</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div class="recuperar-container">
+            <h2>🔑 Redefinir senha</h2>
+            <p style="color:#555;margin-bottom:1.5rem;">Informe seu e-mail cadastrado e crie uma nova senha segura.</p>
+            <form id="formRecuperar">
+                <input type="email" id="emailRecuperar" placeholder="Seu e-mail cadastrado" required>
+                <input type="password" id="novaSenha" placeholder="Nova senha" required>
+                <p id="feedbackSenha"></p>
+                <button type="submit" class="btn btn-primario">Salvar nova senha</button>
+            </form>
+            <p id="msgRecuperar" style="margin-top:1rem;font-weight:500;"></p>
+            <a href="index.html"
+                style="display:inline-block;margin-top:1rem;color:var(--azul-claro);text-decoration:none;">← Voltar ao
+                login</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container" style="text-align:center;">
+            <p>&copy; 2026 TrilhaTech. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const form = document.getElementById('formRecuperar');
+            const msg = document.getElementById('msgRecuperar');
+            const feedbackSenha = document.getElementById('feedbackSenha');
+            const novaSenhaInput = document.getElementById('novaSenha');
+
+            function validarSenhaForte(senha) {
+                const minCaracteres = 8;
+                const temMaiuscula = /[A-Z]/.test(senha);
+                const temMinuscula = /[a-z]/.test(senha);
+                const temNumero = /[0-9]/.test(senha);
+                const temEspecial = /[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]/.test(senha);
+                if (senha.length < minCaracteres) return 'A senha deve ter pelo menos 8 caracteres.';
+                if (!temMaiuscula) return 'A senha deve conter pelo menos uma letra maiúscula.';
+                if (!temMinuscula) return 'A senha deve conter pelo menos uma letra minúscula.';
+                if (!temNumero) return 'A senha deve conter pelo menos um número.';
+                if (!temEspecial) return 'A senha deve conter pelo menos um caractere especial (ex: !@#$%).';
+                return null;
+            }
+
+            novaSenhaInput.addEventListener('input', function () {
+                const senha = novaSenhaInput.value;
+                const erro = validarSenhaForte(senha);
+                if (senha.length === 0) {
+                    feedbackSenha.textContent = '';
+                } else if (erro) {
+                    feedbackSenha.textContent = erro;
+                    feedbackSenha.style.color = '#e94560';
+                } else {
+                    feedbackSenha.textContent = '✅ Senha forte!';
+                    feedbackSenha.style.color = '#2ecc71';
+                }
+            });
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const email = document.getElementById('emailRecuperar').value.trim();
+                const novaSenha = novaSenhaInput.value.trim();
+
+                if (!email || !novaSenha) {
+                    msg.textContent = 'Preencha todos os campos.';
+                    msg.style.color = 'red';
+                    return;
+                }
+                const erroSenha = validarSenhaForte(novaSenha);
+                if (erroSenha) {
+                    msg.textContent = erroSenha;
+                    msg.style.color = 'red';
+                    return;
+                }
+
+                const usuarios = JSON.parse(localStorage.getItem('trilhaTechUsuarios')) || [];
+                const usuarioIndex = usuarios.findIndex(u => u.email === email);
+                if (usuarioIndex === -1) {
+                    msg.textContent = '❌ E-mail não encontrado.';
+                    msg.style.color = 'red';
+                    return;
+                }
+
+                // Atualiza a senha
+                usuarios[usuarioIndex].senha = novaSenha;
+                localStorage.setItem('trilhaTechUsuarios', JSON.stringify(usuarios));
+                msg.textContent = '✅ Senha alterada com sucesso! Redirecionando...';
+                msg.style.color = 'green';
+
+                // Remove sessão ativa (se houver) para obrigar novo login
+                localStorage.removeItem('trilhaTechLogado');
+
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+
+</html>

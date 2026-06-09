@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Por que TI? — TrilhaTech</title>
+    <meta name="description" content="Por que escolher Tecnologia: explicações, mercado, salários e carreiras na TI.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a2e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23e94560' font-family='Arial'%3E🚀%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-porque-ti.css">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <div class="nav-container">
+            <a href="../index.html" class="logo" aria-label="TrilhaTech — Página inicial">
+                🚀 Trilha<span>Tech</span>
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <ul class="nav-links" role="navigation">
+                <li><a href="porque-ti.html">Por que TI?</a></li>
+                <li><a href="areas.html">Áreas</a></li>
+                <li><a href="como-comecar.html">Como Começar</a></li>
+                <li><a href="inclusao-social.html">Inclusão Social</a></li>
+                <li><a href="dicas.html">Dicas</a></li>
+                <li><a href="../index.html#faq">FAQ</a></li>
+                <li><a href="../index.html#login" class="btn btn-primario" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Acessar</a></li>
+                <!-- Perfil na navbar (oculto até login) -->
+                <li id="navPerfil" style="display:none;">
+                    <a href="../perfil.html" class="nav-perfil-link">
+                        <img id="navAvatar" src="" alt="Foto de perfil" class="nav-avatar">
+                        <span id="navNome"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <span class="badge">📚 Artigo Completo</span>
+                <h1>Por que escolher <span>Tecnologia</span>?</h1>
+                <p>Uma visão aprofundada sobre o que é TI, como o mercado funciona, salários, trajetórias e as
+                    oportunidades concretas para quem quer começar hoje.</p>
+                <div class="btn-group">
+                    <a href="../index.html#como-comecar" class="btn btn-primario">Quero começar</a>
+                    <a href="#mercado" class="btn btn-secundario">Ver dados do mercado</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="o-que-e-ti" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>O que é Tecnologia da Informação (TI)?</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">TI é o conjunto de práticas e ferramentas que permitem
+                        coletar, processar, armazenar e distribuir informação para resolver problemas reais.</p>
+                </div>
+
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <div class="icone">🧩</div>
+                        <h3>Definição</h3>
+                        <p>Inclui desenvolvimento de software, infraestrutura, redes, segurança, dados e suporte ao
+                            usuário — tudo alinhado a objetivos de negócio.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">⚙️</div>
+                        <h3>Como funciona</h3>
+                        <p>Integra pessoas, processos e tecnologia. Projetos bem-sucedidos combinam boas práticas,
+                            comunicação e ferramentas adequadas.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">🔁</div>
+                        <h3>Metodologias</h3>
+                        <p>Ágil, DevOps, CI/CD e design centrado no usuário são exemplos de abordagens que melhoram
+                            entrega e qualidade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="areas-ti" style="background:#f0f4f8;" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Áreas da Tecnologia</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">Principais frentes e como escolher a que combina com você.</p>
+                </div>
+
+                <div class="areas-grid">
+                    <div class="area-card">
+                        <div class="emoji">🖥️</div>
+                        <h4>Desenvolvimento Web</h4>
+                        <p>Criação de interfaces e aplicações para a web — front-end, back-end e full-stack.</p>
+                    </div>
+                    <div class="area-card">
+                        <div class="emoji">📊</div>
+                        <h4>Dados & Ciência</h4>
+                        <p>Análise, visualização e modelos preditivos. Bom para quem gosta de estatística aplicada.</p>
+                    </div>
+                    <div class="area-card">
+                        <div class="emoji">🛡️</div>
+                        <h4>Cibersegurança</h4>
+                        <p>Proteção de sistemas e dados; testes de invasão e governança de riscos.</p>
+                    </div>
+                    <div class="area-card">
+                        <div class="emoji">☁️</div>
+                        <h4>Cloud / Infraestrutura</h4>
+                        <p>Serviços em nuvem, redes e arquiteturas escaláveis — foco em disponibilidade e performance.</p>
+                    </div>
+                    <div class="area-card">
+                        <div class="emoji">🎨</div>
+                        <h4>UX/UI</h4>
+                        <p>Design de experiências — ideal para perfis criativos que gostam de resolver problemas humanos.</p>
+                    </div>
+                    <div class="area-card">
+                        <div class="emoji">🤖</div>
+                        <h4>IA & ML</h4>
+                        <p>Modelos inteligentes e automações; grande demanda por habilidades práticas em Python.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mercado" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Mercado de trabalho</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">Tendências, vagas e setores que mais contratam.</p>
+                </div>
+
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <div class="icone">💼</div>
+                        <h3>Alta demanda</h3>
+                        <p>Empresas de todos os setores buscam profissionais de TI — desde fintechs até serviços públicos.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">📈</div>
+                        <h3>Crescimento</h3>
+                        <p>O setor cresce acima da média nacional; oportunidades em startups, corporações e remoto.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">🔗</div>
+                        <h3>Portas de entrada</h3>
+                        <p>Suporte, estágios, bootcamps e freelancing são caminhos transitórios para cargos técnicos.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top:2rem; display:grid; grid-template-columns:1fr 1fr; gap:1.2rem;">
+                    <div class="card-dado">
+                        <h3>Salários</h3>
+                        <p>Remunerações variam por local, experiência e tecnologia. Júnior em desenvolvimento web costuma
+                            iniciar acima do piso médio nacional; cargos de dados e nuvem crescem rapidamente.</p>
+                        <span class="fonte">Fonte: Glassdoor, Brasscom</span>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Possibilidades de carreira</h3>
+                        <p>Trilhas técnicas (engenharia, dados) e trilhas de produto/gestão (PO, gerente técnico) são
+                            comuns — há mobilidade entre elas com experiência.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vantagens" style="background:#fef9f4;" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Vantagens da área</h2>
+                    <div class="linha"></div>
+                </div>
+
+                <div class="dicas-grid">
+                    <div class="dica-card">
+                        <h4>Flexibilidade</h4>
+                        <p>Trabalho remoto e horários flexíveis ampliam o acesso para quem tem limitações de mobilidade
+                            ou responsabilidades locais.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Escalabilidade</h4>
+                        <p>Habilidades podem ser aplicadas globalmente; projetos bem feitos escalam e geram impacto mais
+                            rápido.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Aprendizado contínuo</h4>
+                        <p>Recursos gratuitos e comunidades são vastas — é possível construir carreira com cursos online e
+                            prática.</p>
+                    </div>
+                </div>
+
+                <div style="text-align:center;margin-top:2rem;">
+                    <a href="../index.html#como-comecar" class="btn btn-primario">Comece agora — trilha para
+                        iniciantes</a>
+                    <a href="../recuperar-senha.html" class="btn btn-secundario" style="margin-left:0.8rem;">Entrar/Recuperar</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>🚀 TrilhaTech</h4>
+                <p>Projeto de Extensão Acadêmica • Feito com 💙 para ajudar o próximo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="../index.html#por-que-ti">Por que TI?</a>
+                <a href="../index.html#areas">Áreas da Tecnologia</a>
+                <a href="../index.html#como-comecar">Como Começar</a>
+            </div>
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <a href="../index.html#faq">Perguntas Frequentes</a>
+                <a href="../index.html#contato">Fale Conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="mailto:contato@trilhatech.org" aria-label="Enviar e-mail" target="_blank" rel="noopener"></a>
+                    <a href="https://wa.me/5511912345678" aria-label="WhatsApp" target="_blank" rel="noopener"></a>
+                    <a href="https://www.linkedin.com/company/trilhatech" aria-label="LinkedIn" target="_blank" rel="noopener"></a>
+                    <a href="https://www.instagram.com/trilha.tech" aria-label="Instagram" target="_blank" rel="noopener"></a>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top:2rem; border-top:1px solid #334; padding-top:1.5rem;">
+            <p style="font-size:0.75rem;">&copy; 2026 TrilhaTech. Informações verificadas em fontes públicas.</p>
+        </div>
+    </footer>
+
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo">⬆</button>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

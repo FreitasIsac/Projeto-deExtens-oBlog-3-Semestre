@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Áreas da Tecnologia — TrilhaTech</title>
+    <meta name="description" content="Guia completo das principais áreas da tecnologia, carreiras, salários e demandas.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a2e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23e94560' font-family='Arial'%3E🚀%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-areas.css">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <div class="nav-container">
+            <a href="../index.html" class="logo" aria-label="TrilhaTech — Página inicial">
+                🚀 Trilha<span>Tech</span>
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <ul class="nav-links" role="navigation">
+                <li><a href="porque-ti.html">Por que TI?</a></li>
+                <li><a href="areas.html">Áreas</a></li>
+                <li><a href="como-comecar.html">Como Começar</a></li>
+                <li><a href="inclusao-social.html">Inclusão Social</a></li>
+                <li><a href="dicas.html">Dicas</a></li>
+                <li><a href="../index.html#faq">FAQ</a></li>
+                <li><a href="../index.html#login" class="btn btn-primario" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Acessar</a></li>
+                <!-- Perfil na navbar (oculto até login) -->
+                <li id="navPerfil" style="display:none;">
+                    <a href="../perfil.html" class="nav-perfil-link">
+                        <img id="navAvatar" src="" alt="Foto de perfil" class="nav-avatar">
+                        <span id="navNome"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <span class="badge">📚 Guia Completo</span>
+                <h1>Áreas da <span>Tecnologia</span></h1>
+                <p>Conheça as principais frentes da TI: o que fazem, tecnologias-chave, trilhas de carreira e a
+                    demanda do mercado.</p>
+                <div class="btn-group">
+                    <a href="../index.html#como-comecar" class="btn btn-primario">Trilha para iniciantes</a>
+                    <a href="#grid-areas" class="btn btn-secundario">Explorar áreas</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="intro" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Por que existem tantas áreas?</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">A tecnologia é vasta e cada área resolve problemas
+                        distintos — desde experiência do usuário até processamento em larga escala.</p>
+                </div>
+                <p style="max-width:900px;margin:0 auto;color:#444;">Algumas áreas exigem mais matemática (ciência de
+                    dados), outras mais design e empatia (UX/UI), e outras mais foco em operações e infraestrutura
+                    (Cloud/DevOps). Você pode escolher por afinidade, demanda de mercado ou remuneração.</p>
+            </div>
+        </section>
+
+        <section id="grid-areas" class="fade-in" style="background:#f5f7fa;">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Principais áreas</h2>
+                    <div class="linha"></div>
+                </div>
+
+                <div class="areas-grid">
+                    <!-- Development Web -->
+                    <article class="area-card">
+                        <div class="emoji">🖥️</div>
+                        <h4>Desenvolvimento Web</h4>
+                        <p>Construção de sites e aplicações acessíveis e performáticas.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> HTML, CSS, JavaScript, frameworks (React, Vue, Angular)</li>
+                            <li><strong>Carreiras:</strong> Front-end, Back-end, Full Stack, engenheiro de performance</li>
+                            <li><strong>Salário médio:</strong> Júnior R$2.500–R$4.000; Pleno/Sênior acima de R$6.000</li>
+                            <li><strong>Demanda:</strong> Muito alta — presença em empresas de todos os portes</li>
+                        </ul>
+                    </article>
+
+                    <!-- Desenvolvimento Mobile -->
+                    <article class="area-card">
+                        <div class="emoji">📱</div>
+                        <h4>Desenvolvimento Mobile</h4>
+                        <p>Criação de apps nativos e híbridos para iOS e Android.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> Kotlin, Swift, Flutter, React Native</li>
+                            <li><strong>Carreiras:</strong> Mobile Developer, Engenheiro de Apps, QA Mobile</li>
+                            <li><strong>Salário médio:</strong> Júnior R$3.000–R$5.000; Sênior R$7.000+</li>
+                            <li><strong>Demanda:</strong> Alta, especialmente para mobile-first companies</li>
+                        </ul>
+                    </article>
+
+                    <!-- Front-end -->
+                    <article class="area-card">
+                        <div class="emoji">🎨</div>
+                        <h4>Front-end</h4>
+                        <p>Foco em interfaces, usabilidade e performance no navegador.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> JavaScript, TypeScript, CSS, performance, acessibilidade (a11y)</li>
+                            <li><strong>Carreiras:</strong> Front-end Dev, UI Engineer, Accessibility Specialist</li>
+                            <li><strong>Salário médio:</strong> Júnior R$2.500–R$4.500; Pleno/Sênior >R$6.000</li>
+                            <li><strong>Demanda:</strong> Muito alta — essencial em produtos digitais</li>
+                        </ul>
+                    </article>
+
+                    <!-- Back-end -->
+                    <article class="area-card">
+                        <div class="emoji">🧠</div>
+                        <h4>Back-end</h4>
+                        <p>Servidores, APIs, lógica de negócio e integração com bancos de dados.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> Node.js, Python, Java, Go, SQL/NoSQL</li>
+                            <li><strong>Carreiras:</strong> Back-end Dev, API Engineer, SRE</li>
+                            <li><strong>Salário médio:</strong> Júnior R$3.000–R$5.000; Sênior R$8.000+</li>
+                            <li><strong>Demanda:</strong> Muito alta — crítico para produtos escaláveis</li>
+                        </ul>
+                    </article>
+
+                    <!-- Full Stack -->
+                    <article class="area-card">
+                        <div class="emoji">🧩</div>
+                        <h4>Full Stack</h4>
+                        <p>Combina front-end e back-end para criar soluções completas.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> JavaScript/TypeScript, Node, frameworks web, bancos de dados</li>
+                            <li><strong>Carreiras:</strong> Full Stack Dev, Tech Lead</li>
+                            <li><strong>Salário médio:</strong> Júnior R$3.000–R$6.000; Sênior R$9.000+</li>
+                            <li><strong>Demanda:</strong> Alta — muito valorizado em times pequenos</li>
+                        </ul>
+                    </article>
+
+                    <!-- Inteligência Artificial -->
+                    <article class="area-card">
+                        <div class="emoji">🤖</div>
+                        <h4>Inteligência Artificial</h4>
+                        <p>Modelos, automações e soluções que simulam comportamento inteligente.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> Python, TensorFlow, PyTorch, NLP, modelos generativos</li>
+                            <li><strong>Carreiras:</strong> ML Engineer, Researcher, Applied Scientist</li>
+                            <li><strong>Salário médio:</strong> Júnior R$4.000–R$7.000; Sênior R$10.000+</li>
+                            <li><strong>Demanda:</strong> Muito alta — área em expansão</li>
+                        </ul>
+                    </article>
+
+                    <!-- Ciência de Dados -->
+                    <article class="area-card">
+                        <div class="emoji">📊</div>
+                        <h4>Ciência de Dados</h4>
+                        <p>Transforma dados em insights e decisões através de análise e modelagem.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> Python, R, SQL, ferramentas de visualização (Tableau, Power BI)</li>
+                            <li><strong>Carreiras:</strong> Data Analyst, Data Scientist, BI Engineer</li>
+                            <li><strong>Salário médio:</strong> Júnior R$3.000–R$6.000; Sênior R$9.000+</li>
+                            <li><strong>Demanda:</strong> Alta — adotada por empresas orientadas a dados</li>
+                        </ul>
+                    </article>
+
+                    <!-- Cibersegurança -->
+                    <article class="area-card">
+                        <div class="emoji">🛡️</div>
+                        <h4>Cibersegurança</h4>
+                        <p>Proteção de sistemas, dados e infraestruturas contra ameaças.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> SIEM, pentesting, criptografia, ferramentas de monitoramento</li>
+                            <li><strong>Carreiras:</strong> Security Analyst, Ethical Hacker, Security Engineer</li>
+                            <li><strong>Salário médio:</strong> Júnior R$3.500–R$6.000; Sênior R$10.000+</li>
+                            <li><strong>Demanda:</strong> Muito alta — segurança é prioridade constante</li>
+                        </ul>
+                    </article>
+
+                    <!-- Cloud Computing -->
+                    <article class="area-card">
+                        <div class="emoji">☁️</div>
+                        <h4>Cloud Computing</h4>
+                        <p>Plataformas como AWS, Azure e Google Cloud para soluções escaláveis.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> AWS, Azure, GCP, contêineres, Kubernetes</li>
+                            <li><strong>Carreiras:</strong> Cloud Engineer, Architect, SRE</li>
+                            <li><strong>Salário médio:</strong> Júnior R$4.000–R$7.000; Sênior R$12.000+</li>
+                            <li><strong>Demanda:</strong> Muito alta — essencial em infra moderna</li>
+                        </ul>
+                    </article>
+
+                    <!-- DevOps -->
+                    <article class="area-card">
+                        <div class="emoji">🔁</div>
+                        <h4>DevOps</h4>
+                        <p>Automação, integração e entrega contínua para velocidade e confiabilidade.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> CI/CD, Docker, Kubernetes, Terraform, Jenkins</li>
+                            <li><strong>Carreiras:</strong> DevOps Engineer, Platform Engineer</li>
+                            <li><strong>Salário médio:</strong> Júnior R$3.500–R$6.000; Sênior R$11.000+</li>
+                            <li><strong>Demanda:</strong> Alta — adotado por times que buscam escala</li>
+                        </ul>
+                    </article>
+
+                    <!-- UX/UI Design -->
+                    <article class="area-card">
+                        <div class="emoji">🎯</div>
+                        <h4>UX/UI Design</h4>
+                        <p>Design centrado no usuário e criação de interfaces eficientes e acessíveis.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> Figma, Sketch, prototipagem, testes de usabilidade</li>
+                            <li><strong>Carreiras:</strong> UX Researcher, Product Designer, UI Designer</li>
+                            <li><strong>Salário médio:</strong> Júnior R$2.500–R$4.500; Sênior R$8.000+</li>
+                            <li><strong>Demanda:</strong> Alta — experiência é um diferencial competitivo</li>
+                        </ul>
+                    </article>
+
+                    <!-- Desenvolvimento de Jogos -->
+                    <article class="area-card">
+                        <div class="emoji">🎮</div>
+                        <h4>Desenvolvimento de Jogos</h4>
+                        <p>Criação de jogos para múltiplas plataformas, com foco em performance e experiência.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> Unity, Unreal Engine, C#, C++, shaders</li>
+                            <li><strong>Carreiras:</strong> Game Developer, Technical Artist, Level Designer</li>
+                            <li><strong>Salário médio:</strong> Variável; Júnior R$2.500–R$5.000; Sênior R$8.000+</li>
+                            <li><strong>Demanda:</strong> Moderada — mercado nichado e criativo</li>
+                        </ul>
+                    </article>
+
+                    <!-- Banco de Dados -->
+                    <article class="area-card">
+                        <div class="emoji">🗄️</div>
+                        <h4>Banco de Dados</h4>
+                        <p>Modelagem, otimização e manutenção de sistemas de armazenamento de dados.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> PostgreSQL, MySQL, MongoDB, Redis</li>
+                            <li><strong>Carreiras:</strong> DBA, Data Engineer, Database Developer</li>
+                            <li><strong>Salário médio:</strong> Júnior R$3.000–R$5.500; Sênior R$9.000+</li>
+                            <li><strong>Demanda:</strong> Alta — dados são o coração das aplicações modernas</li>
+                        </ul>
+                    </article>
+
+                    <!-- Redes -->
+                    <article class="area-card">
+                        <div class="emoji">🔌</div>
+                        <h4>Redes</h4>
+                        <p>Projeto e operação de infra de comunicação: roteadores, switches e protocolos.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> TCP/IP, BGP, VLANs, equipamentos Cisco/Juniper</li>
+                            <li><strong>Carreiras:</strong> Network Engineer, Network Analyst</li>
+                            <li><strong>Salário médio:</strong> Júnior R$2.500–R$4.500; Sênior R$8.000+</li>
+                            <li><strong>Demanda:</strong> Estável — essencial em empresas com infraestrutura própria</li>
+                        </ul>
+                    </article>
+
+                    <!-- QA/Testes -->
+                    <article class="area-card">
+                        <div class="emoji">✅</div>
+                        <h4>QA / Testes de Software</h4>
+                        <p>Garantia de qualidade através de testes manuais e automatizados.</p>
+                        <ul>
+                            <li><strong>Tecnologias:</strong> Selenium, Cypress, Playwright, testes unitários</li>
+                            <li><strong>Carreiras:</strong> QA Analyst, Test Automation Engineer</li>
+                            <li><strong>Salário médio:</strong> Júnior R$2.200–R$4.000; Sênior R$7.000+</li>
+                            <li><strong>Demanda:</strong> Alta — qualidade é requisito para release seguro</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div style="text-align:center;margin-top:2rem;">
+                    <a href="../index.html#como-comecar" class="btn btn-primario">Quero começar na área</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>🚀 TrilhaTech</h4>
+                <p>Projeto de Extensão Acadêmica • Feito com 💙 para ajudar o próximo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="../index.html#por-que-ti">Por que TI?</a>
+                <a href="../index.html#como-comecar">Como Começar</a>
+            </div>
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <a href="../index.html#faq">Perguntas Frequentes</a>
+                <a href="../index.html#contato">Fale Conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="mailto:contato@trilhatech.org" aria-label="Enviar e-mail" target="_blank" rel="noopener"></a>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top:2rem; border-top:1px solid #334; padding-top:1.5rem;">
+            <p style="font-size:0.75rem;">&copy; 2026 TrilhaTech. Informações e médias salariais são estimativas.</p>
+        </div>
+    </footer>
+
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo">⬆</button>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+/* Ajustes de hero para página de artigo */
+.hero {
+    padding: 4rem 1.5rem 3rem;
+}
+
+.hero p {
+    max-width: 780px;
+}
+
+/* responsividade cards e grids */
+@media (max-width: 768px) {
+    .cards-dados {
+        grid-template-columns: 1fr;
+    }
+    .areas-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+section {
+    color: #222;
+}

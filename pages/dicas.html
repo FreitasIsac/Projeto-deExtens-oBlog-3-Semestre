@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dicas — TrilhaTech</title>
+    <meta name="description" content="Dicas práticas e motivacionais para quem está aprendendo programação e tecnologia.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a2e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23e94560' font-family='Arial'%3E🚀%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-dicas.css">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <div class="nav-container">
+            <a href="../index.html" class="logo" aria-label="TrilhaTech — Página inicial">🚀 Trilha<span>Tech</span></a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <ul class="nav-links" role="navigation">
+                <li><a href="porque-ti.html">Por que TI?</a></li>
+                <li><a href="areas.html">Áreas</a></li>
+                <li><a href="como-comecar.html">Como Começar</a></li>
+                <li><a href="inclusao-social.html">Inclusão Social</a></li>
+                <li><a href="dicas.html">Dicas</a></li>
+                <li><a href="../index.html#faq">FAQ</a></li>
+                <li><a href="../index.html#login" class="btn btn-primario" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Acessar</a></li>
+                <!-- Perfil na navbar (oculto até login) -->
+                <li id="navPerfil" style="display:none;">
+                    <a href="../perfil.html" class="nav-perfil-link">
+                        <img id="navAvatar" src="" alt="Foto de perfil" class="nav-avatar">
+                        <span id="navNome"></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <span class="badge">💡 Dicas e Estratégias</span>
+                <h1>Superando as <span>Dificuldades</span></h1>
+                <p>Dicas práticas, técnicas de estudo e inspiração para seguir firme na jornada de aprender tecnologia.</p>
+                <div class="btn-group">
+                    <a href="#top-dicas" class="btn btn-primario">Ver dicas rápidas</a>
+                    <a href="como-comecar.html" class="btn btn-secundario">Seguir o roteiro</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="top-dicas" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Dicas práticas para aprender programação</h2>
+                    <div class="linha"></div>
+                    <p style="color:#666;margin-top:0.5rem;">Métodos testados para transformar estudo em resultado.</p>
+                </div>
+
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <div class="icone">🧠</div>
+                        <h3>Prática constante</h3>
+                        <p>Estudar um pouco todo dia (30–60 min) supera maratonas esporádicas. Micro-hábitos importam.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">🎯</div>
+                        <h3>Objetivos claros</h3>
+                        <p>Defina metas semanais e projetos pequenos; medir progresso mantém a motivação.</p>
+                    </div>
+                    <div class="card-dado">
+                        <div class="icone">🔁</div>
+                        <h3>Repetição e revisão</h3>
+                        <p>Rever conceitos e reescrever código consolida aprendizado e reduz esquecimento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="temas" style="background:#f0f4f8;" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Como lidar com dificuldades comuns</h2>
+                    <div class="linha"></div>
+                </div>
+
+                <div class="dicas-grid">
+                    <div class="dica-card">
+                        <h4>Erros e bugs</h4>
+                        <p>Debug é parte do trabalho. Ler mensagens de erro, isolar o problema e escrever testes ajudam a
+                            encontrar soluções mais rápido.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Procrastinação</h4>
+                        <p>Use Pomodoro, minimize distrações e tenha sessões curtas e focadas. Comece com 25 minutos.
+                        </p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Comparação com outros</h4>
+                        <p>Compare seu progresso consigo mesmo. Todos aprendem em ritmos diferentes; celebre pequenos avanços.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Estudar sozinho</h4>
+                        <p>Participe de comunidades, peça revisão de código e contribua em projetos open source pequenos.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Melhorar lógica</h4>
+                        <p>Resolva problemas no <em>codingame</em>, <em>exercism</em>, e pratique algoritmos básicos.</p>
+                    </div>
+                    <div class="dica-card">
+                        <h4>Ganhar confiança</h4>
+                        <p>Construa um projeto simples e torne-o público. Feedback real aumenta confiança e visibilidade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rotina" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Como montar uma rotina de estudos</h2>
+                    <div class="linha"></div>
+                </div>
+
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <h3>Planeje a semana</h3>
+                        <p>Reserve momentos fixos para teoria, prática e revisão. Equilibre leitura, vídeos e projetos.</p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Ferramentas de produtividade</h3>
+                        <p>Use Trello/Notion para tarefas, Pomodone ou TomatoTimer para foco, e calendários para agendar.
+                        </p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Medição de progresso</h3>
+                        <p>Mantenha um diário de estudos com o que aprendeu, problemas resolvidos e recursos úteis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="extras" style="background:#fef9f4;" class="fade-in">
+            <div class="container">
+                <div class="section-titulo">
+                    <h2>Recursos e métodos</h2>
+                    <div class="linha"></div>
+                </div>
+
+                <div class="cards-dados">
+                    <div class="card-dado">
+                        <h3>Plataformas</h3>
+                        <p>FreeCodeCamp, Codecademy, Coursera, Origamid e YouTube para tutoriais passo a passo.</p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Livros & Leituras</h3>
+                        <p>Comece com materiais práticos: "Eloquent JavaScript" (para quem estuda JS) e guias de Git.</p>
+                    </div>
+                    <div class="card-dado">
+                        <h3>Comunidades</h3>
+                        <p>Discord, Telegram, GitHub e fóruns locais. Perguntar e ensinar fortalece o conhecimento.</p>
+                    </div>
+                </div>
+
+                <div style="text-align:center;margin-top:1.5rem;">
+                    <a href="como-comecar.html" class="btn btn-primario">Ver o roteiro completo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="frases" class="fade-in">
+            <div class="container" style="text-align:center;">
+                <h3 style="color:var(--azul-profundo);">Frase do dia</h3>
+                <p style="font-size:1.1rem;color:#555;max-width:800px;margin:0.6rem auto;">"A persistência é mais
+                    poderosa que o talento — pratique um pouco todo dia."</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>🚀 TrilhaTech</h4>
+                <p>Projeto de Extensão Acadêmica • Feito com 💙 para ajudar o próximo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="../index.html#por-que-ti">Por que TI?</a>
+                <a href="../index.html#areas">Áreas da Tecnologia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <a href="../index.html#faq">Perguntas Frequentes</a>
+                <a href="../index.html#contato">Fale Conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="mailto:contato@trilhatech.org" aria-label="Enviar e-mail" target="_blank" rel="noopener"></a>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top:2rem; border-top:1px solid #334; padding-top:1.5rem;">
+            <p style="font-size:0.75rem;">&copy; 2026 TrilhaTech. Dicas com foco em prática e acessibilidade.</p>
+        </div>
+    </footer>
+
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo">⬆</button>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

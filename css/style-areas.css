@@ -1,0 +1,18 @@
+.areas-grid article.area-card {
+    text-align: left;
+    padding: 1.6rem;
+}
+
+.areas-grid article.area-card ul {
+    margin-top: 0.6rem;
+    color: #444;
+    font-size: 0.95rem;
+    list-style: disc;
+    padding-left: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .areas-grid {
+        grid-template-columns: 1fr;
+    }
+}

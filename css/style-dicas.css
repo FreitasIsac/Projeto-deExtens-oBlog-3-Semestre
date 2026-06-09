@@ -1,0 +1,16 @@
+.cards-dados .card-dado h3 {
+    color: var(--azul-claro);
+}
+
+.dicas-grid .dica-card h4 {
+    color: var(--azul-profundo);
+}
+
+@media (max-width: 768px) {
+    .cards-dados {
+        grid-template-columns: 1fr;
+    }
+    .dicas-grid {
+        grid-template-columns: 1fr;
+    }
+}
